@@ -6,7 +6,7 @@
 # container healthcheck, and one uvicorn worker (SQLite single-writer and the
 # in-process session cache; see docs/production/performance-report.md).
 
-FROM python:3.12-slim AS base
+FROM python:3.15-slim AS base
 
 # System deps: ffmpeg decodes uploaded audio (speech assessment, Whisper).
 RUN apt-get update \
